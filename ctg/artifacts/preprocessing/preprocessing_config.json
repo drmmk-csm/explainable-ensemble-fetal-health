@@ -1,0 +1,49 @@
+{
+    "feature_selection": "All Features",
+    "number_of_features": 21,
+    "deduplication": "Within-group exact duplicates",
+    "imputation": "Median",
+    "scaling": "StandardScaler",
+    "cross_validation": "StratifiedGroupKFold",
+    "n_splits": 5,
+    "random_state": 42,
+    "target": "NSP",
+    "class_labels": [
+        1,
+        2,
+        3
+    ],
+    "features": [
+        "LB",
+        "AC",
+        "FM",
+        "UC",
+        "ASTV",
+        "MSTV",
+        "ALTV",
+        "MLTV",
+        "DL",
+        "DS",
+        "DP",
+        "Width",
+        "Min",
+        "Max",
+        "Nmax",
+        "Nzeros",
+        "Mode",
+        "Mean",
+        "Median",
+        "Variance",
+        "Tendency"
+    ],
+    "class_names": {
+        "1": "Normal",
+        "2": "Suspect",
+        "3": "Pathological"
+    },
+    "default_resampling": "No Resampling",
+    "pipeline_state": "Unfitted",
+    "deduplication_scope": "Training partition only",
+    "sklearn_version": "1.9.1",
+    "imblearn_version": "0.14.2"
+}
